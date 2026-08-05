@@ -4,5 +4,7 @@
 @use "./tokens/utils";
 
 @use "./components/form";
+@use "./components/shared";
 
 @use "./pages/landing";
+@use "./pages/admin";

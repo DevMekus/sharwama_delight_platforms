@@ -8,9 +8,14 @@
   --shadow-sm: 0 2px 8px rgba(44, 7, 9, .08);
   --shadow-md: 0 8px 24px rgba(44, 7, 9, .12);
   --shadow-lg: 0 20px 48px rgba(44, 7, 9, .18);
+  --shadow-xs:0 1px 4px rgba(0,0,0,0.06);
+  --shadow:0 2px 16px rgba(26,107,60,0.07);
 
   --header-h: 68px;
   --container: 1240px;
+
+  --topbar-h:60px;
+  --sidebar-w:240px;
 }
 
 /* ---------------------------- utility ---------------------------- */
